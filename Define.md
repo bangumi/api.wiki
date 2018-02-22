@@ -5,6 +5,11 @@
      4 = Game
      6 = Real
 
+### Response Group
+     Small
+     Medium
+     Large
+
 ### Status Code
     200 OK
     202 Accepted
